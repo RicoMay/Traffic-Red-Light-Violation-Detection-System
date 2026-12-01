@@ -18,6 +18,18 @@ The system provides a PyQt6 desktop application that supports local processing a
 
 The cloud-based workflow allows users to upload traffic videos from their desktop application, process them using Kaggle GPU, and download the results for playback.
 
+## 🎬 Project Demonstration
+
+Click the thumbnail below to watch the project demonstration.
+
+<div align="center">
+
+[![Traffic Red Light Violation Detection System](https://img.youtube.com/vi/01xZVWIt-s0/hqdefault.jpg)](https://www.youtube.com/watch?v=01xZVWIt-s0)
+
+**Traffic Red Light Violation Detection System**
+
+</div>
+
 ## 🎯 2. Project Objectives
 
 - Detect red traffic lights using a custom-trained YOLO11s.pt model.
@@ -215,19 +227,6 @@ The Kaggle processing pipeline supports the following output files:
 | `summary.json` | Processing summary              |
 
 Downloaded results are managed locally in the output directory and can be reused through the result cache.
-
-
-## 🎬 Project Demonstration
-
-Click the thumbnail below to watch the project demonstration.
-
-<div align="center">
-
-[![Traffic Red Light Violation Detection System](https://img.youtube.com/vi/01xZVWIt-s0/hqdefault.jpg)](https://www.youtube.com/watch?v=01xZVWIt-s0)
-
-**Traffic Red Light Violation Detection System**
-
-</div>
 
 
 ## 🚧 10. Current Limitations
