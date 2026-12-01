@@ -109,7 +109,7 @@ Traffic-Red-Light-Violation-Detection/
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Traffic-Red-Light-Violation-Detection.git
+git clone https://github.com/RicoMay/Traffic-Red-Light-Violation-Detection.git
 ```
 
 ### Step 2: Navigate to the Project
