@@ -216,10 +216,18 @@ The Kaggle processing pipeline supports the following output files:
 
 Downloaded results are managed locally in the output directory and can be reused through the result cache.
 
+
 ## 🎬 Project Demonstration
 
+Click the thumbnail below to watch the project demonstration.
 
-The following video demonstrates the Traffic Red Light Violation Detection System in action.
+<div align="center">
+
+[![Traffic Red Light Violation Detection System](https://img.youtube.com/vi/01xZVWIt-s0/hqdefault.jpg)](https://www.youtube.com/watch?v=01xZVWIt-s0)
+
+**Traffic Red Light Violation Detection System**
+
+</div>
 
 
 ## 🚧 10. Current Limitations
