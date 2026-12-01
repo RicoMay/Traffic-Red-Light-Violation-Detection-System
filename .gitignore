@@ -1,0 +1,38 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# Kaggle credentials and secrets
+.kaggle/
+kaggle.json
+credentials.json
+.env
+.env.*
+
+# Model weights
+*.pt
+*.pth
+
+# Generated results
+output_videos/
+video_results/
+
+# Temporary Kaggle files
+kaggle_bridge/_work/
+
+# Cache
+.cache/
+*.log
+
+# IDE files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
